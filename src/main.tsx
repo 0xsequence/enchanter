@@ -135,7 +135,7 @@ const queryClient = new QueryClient()
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <MantineProvider theme={theme} forceColorScheme="light">
-      <Router>
+      <Router useTransitions={false}>
         <WagmiProvider config={config}>
         <QueryClientProvider client={queryClient}>
           <ConnectKitProvider
